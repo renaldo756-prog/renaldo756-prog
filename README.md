@@ -43,7 +43,7 @@ Roteiro dos primeiros laboratórios em ambientes próprios ou autorizados.
 
 ## Atividade
 
-[![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Frenaldo756-prog&query=%24.public_repos&style=flat-square&label=reposit%C3%B3rios%20p%C3%BAblicos&color=36efac&labelColor=102236)](https://github.com/renaldo756-prog?tab=repositories)
+[![Estrelas do portfólio](https://img.shields.io/github/stars/renaldo756-prog/renaldo756-prog?style=flat-square&label=estrelas%20do%20portf%C3%B3lio&color=36efac&labelColor=102236)](https://github.com/renaldo756-prog/renaldo756-prog)
 [![Seguidores](https://img.shields.io/github/followers/renaldo756-prog?style=flat-square&label=seguidores&color=48bfff&labelColor=102236)](https://github.com/renaldo756-prog?tab=followers)
 
 [Ver repositórios públicos](https://github.com/renaldo756-prog?tab=repositories) · [Como organizo os projetos](./GUIA.md)
